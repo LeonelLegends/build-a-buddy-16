@@ -97,7 +97,7 @@ export function Footer() {
                 <Mail className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                 <a
                   href="mailto:support@legendsinsuranceservices.com"
-                  className="break-all hover:text-gold"
+                  className="break-words hover:text-gold"
                   aria-label="Email support@legendsinsuranceservices.com"
                 >
                   support@legendsinsuranceservices.com
