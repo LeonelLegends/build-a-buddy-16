@@ -37,8 +37,8 @@ export function Footer() {
   return (
     <>
       <footer className="mt-24 border-t border-border bg-primary text-primary-foreground">
-        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-4">
-          <div className="md:col-span-2">
+        <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 md:grid-cols-12">
+          <div className="md:col-span-4">
             <Link to="/" className="flex items-center gap-3 group shrink-0" aria-label="Legends Insurance Services">
               <img src={logo} alt="Legends Insurance Services logo — Sarasota, FL insurance agency" width={240} height={80} decoding="async" className="h-20 w-auto rounded-md" />
               <span
