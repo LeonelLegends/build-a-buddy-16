@@ -80,7 +80,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="md:col-span-5">
             <h4 className="text-sm font-semibold uppercase tracking-wider text-gold">{t("nav.contact")}</h4>
             <address className="mt-4 min-w-0 space-y-3 text-sm not-italic text-primary-foreground/75">
               <p className="flex min-w-0 items-center gap-2">
