@@ -32,6 +32,6 @@ function ServicesPage() {
         </h1>
       </section>
       <PolicySlideshow />
-    </main>
+    </>
   );
 }
