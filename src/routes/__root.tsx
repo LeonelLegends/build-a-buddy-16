@@ -58,27 +58,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Legends Insurance — Annuities, Life & Employee Benefits" },
+      { title: "Legends Insurance Services | Financial Protection in Sarasota, FL" },
       {
         name: "description",
         content:
-          "Independent insurance agency offering annuities, IUL, whole & term life, and Section 125 cafeteria plans for businesses with 50+ employees. Bilingual service.",
+          "Sarasota, FL insurance agency for annuities, life insurance and Section 125 employee benefits. Book your free bilingual consultation today.",
       },
       { name: "author", content: "Legends Insurance Services" },
       { property: "og:site_name", content: "Legends Insurance Services" },
-      { property: "og:title", content: "Legends Insurance — Annuities, Life & Employee Benefits" },
+      {
+        property: "og:title",
+        content: "Legends Insurance Services | Financial Protection in Sarasota, FL",
+      },
       {
         property: "og:description",
         content:
-          "Family-first financial protection — annuities, life insurance, and employee benefit packages. Bilingual.",
+          "Sarasota, FL insurance agency for annuities, life insurance and Section 125 employee benefits. Free bilingual consultation.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Legends Insurance — Annuities, Life & Employee Benefits" },
+      {
+        name: "twitter:title",
+        content: "Legends Insurance Services | Financial Protection in Sarasota, FL",
+      },
       {
         name: "twitter:description",
         content:
-          "Family-first financial protection — annuities, life insurance, and employee benefit packages. Bilingual.",
+          "Sarasota, FL insurance agency for annuities, life insurance and Section 125 employee benefits. Free bilingual consultation.",
       },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0a14f57e-b44f-471b-9cbf-ae946ec67e11/id-preview-c6ead256--a7893bcb-5c04-4483-b9fc-472b0c371604.lovable.app-1780873847292.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0a14f57e-b44f-471b-9cbf-ae946ec67e11/id-preview-c6ead256--a7893bcb-5c04-4483-b9fc-472b0c371604.lovable.app-1780873847292.png" },
