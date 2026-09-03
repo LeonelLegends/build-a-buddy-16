@@ -63,7 +63,7 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm text-primary-foreground/70">{t("footer.tagline")}</p>
           </div>
 
-          <div>
+          <div className="md:col-span-3">
             <h4 className="text-sm font-semibold uppercase tracking-wider text-gold">{t("nav.services")}</h4>
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/75">
               {svc("Term Life Insurance", "footer.svc.term")}
