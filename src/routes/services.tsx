@@ -4,7 +4,7 @@ import { PolicySlideshow } from "@/components/PolicySlideshow";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Legends Insurance" },
+      { title: "Our Insurance Services | Legends Insurance Services — Sarasota, FL" },
       {
         name: "description",
         content:
@@ -16,22 +16,22 @@ export const Route = createFileRoute("/services")({
         content:
           "HYSA, 401(k), Roth IRA, Life, Living Benefits, Term, Permanent, IUL, and Annuities — find the right policy for your goals.",
       },
-      { property: "og:url", content: "https://build-a-buddy-16.lovable.app/services" },
+      { property: "og:url", content: "https://legendsinsuranceservices.lovable.app/services" },
     ],
-    links: [{ rel: "canonical", href: "https://build-a-buddy-16.lovable.app/services" }],
+    links: [{ rel: "canonical", href: "https://legendsinsuranceservices.lovable.app/services" }],
   }),
   component: ServicesPage,
 });
 
 function ServicesPage() {
   return (
-    <main>
+    <>
       <section className="mx-auto max-w-7xl px-6 pt-16 pb-6">
         <h1 className="font-display text-4xl font-bold tracking-tight text-primary md:text-5xl">
           Our Insurance Services
         </h1>
       </section>
       <PolicySlideshow />
-    </main>
+    </>
   );
 }

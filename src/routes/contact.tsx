@@ -15,7 +15,7 @@ declare global {
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Legends Insurance Services" },
+      { title: "Contact Us | Legends Insurance Services — Sarasota, FL" },
       {
         name: "description",
         content:
@@ -27,9 +27,9 @@ export const Route = createFileRoute("/contact")({
         content:
           "Book a free, bilingual consultation on annuities, life insurance, or employee benefit packages.",
       },
-      { property: "og:url", content: "https://build-a-buddy-16.lovable.app/contact" },
+      { property: "og:url", content: "https://legendsinsuranceservices.lovable.app/contact" },
     ],
-    links: [{ rel: "canonical", href: "https://build-a-buddy-16.lovable.app/contact" }],
+    links: [{ rel: "canonical", href: "https://legendsinsuranceservices.lovable.app/contact" }],
   }),
   component: ContactPage,
 });
