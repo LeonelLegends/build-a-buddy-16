@@ -7,6 +7,7 @@ export const Route = createFileRoute("/benefits")({
   head: () => ({
     meta: [
       { title: "Employee Benefits & Section 125 Plans | Sarasota, FL" },
+      { property: "og:type", content: "website" },
       {
         name: "description",
         content:
