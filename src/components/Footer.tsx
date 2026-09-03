@@ -82,37 +82,37 @@ export function Footer() {
 
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-gold">{t("nav.contact")}</h4>
-            <address className="mt-4 space-y-3 text-sm not-italic text-primary-foreground/75">
-              <p className="flex items-center gap-2">
-                <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+            <address className="mt-4 min-w-0 space-y-3 text-sm not-italic text-primary-foreground/75">
+              <p className="flex min-w-0 items-center gap-2">
+                <Phone className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                 <a
                   href={isMobile ? "https://wa.me/19412650210" : "tel:+19412650210"}
-                  className="hover:text-gold"
+                  className="break-words hover:text-gold"
                   aria-label="Call Legends Insurance Services at (941) 265-0210"
                 >
                   (941) 265-0210
                 </a>
               </p>
-              <p className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-gold" aria-hidden="true" />
+              <p className="flex min-w-0 items-center gap-2">
+                <Mail className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                 <a
                   href="mailto:support@legendsinsuranceservices.com"
-                  className="hover:text-gold"
+                  className="break-all hover:text-gold"
                   aria-label="Email support@legendsinsuranceservices.com"
                 >
                   support@legendsinsuranceservices.com
                 </a>
               </p>
-              <p className="flex items-start gap-2">
+              <p className="flex min-w-0 items-start gap-2">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                <span>
+                <span className="min-w-0">
                   <span className="block">Sarasota, FL 34231</span>
                   <span className="block">United States</span>
                 </span>
               </p>
-              <p className="flex items-start gap-2">
+              <p className="flex min-w-0 items-start gap-2">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                <span>
+                <span className="min-w-0">
                   {t("contact.hoursLabel")}:{" "}
                   <time dateTime="Mo-Fr 09:00-18:00">{t("contact.hoursValue")}</time>
                 </span>
