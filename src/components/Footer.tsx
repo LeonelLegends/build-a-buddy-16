@@ -103,16 +103,16 @@ export function Footer() {
                   support@legendsinsuranceservices.com
                 </a>
               </p>
-              <p className="flex items-start gap-2">
+              <p className="flex min-w-0 items-start gap-2">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                <span>
+                <span className="min-w-0">
                   <span className="block">Sarasota, FL 34231</span>
                   <span className="block">United States</span>
                 </span>
               </p>
-              <p className="flex items-start gap-2">
+              <p className="flex min-w-0 items-start gap-2">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                <span>
+                <span className="min-w-0">
                   {t("contact.hoursLabel")}:{" "}
                   <time dateTime="Mo-Fr 09:00-18:00">{t("contact.hoursValue")}</time>
                 </span>
