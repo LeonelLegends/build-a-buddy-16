@@ -16,9 +16,9 @@ export const Route = createFileRoute("/services")({
         content:
           "HYSA, 401(k), Roth IRA, Life, Living Benefits, Term, Permanent, IUL, and Annuities — find the right policy for your goals.",
       },
-      { property: "og:url", content: "https://build-a-buddy-16.lovable.app/services" },
+      { property: "og:url", content: "https://legendsinsuranceservices.lovable.app/services" },
     ],
-    links: [{ rel: "canonical", href: "https://build-a-buddy-16.lovable.app/services" }],
+    links: [{ rel: "canonical", href: "https://legendsinsuranceservices.lovable.app/services" }],
   }),
   component: ServicesPage,
 });

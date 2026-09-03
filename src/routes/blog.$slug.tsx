@@ -39,7 +39,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const m = loaderData?.meta;
     const title = m?.title ?? "Blog Post";
     const description = m?.summary ?? "Insights from Legends Insurance Services.";
-    const url = `https://build-a-buddy-16.lovable.app/blog/${params.slug}`;
+    const url = `https://legendsinsuranceservices.lovable.app/blog/${params.slug}`;
     const meta: Array<Record<string, string>> = [
       { title: `${title} — Legends Insurance` },
       { name: "description", content: description },

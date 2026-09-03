@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { supabase } from "@/integrations/supabase/client";
 
-const BASE_URL = "https://build-a-buddy-16.lovable.app";
+const BASE_URL = "https://legendsinsuranceservices.lovable.app";
 
 interface SitemapEntry {
   path: string;

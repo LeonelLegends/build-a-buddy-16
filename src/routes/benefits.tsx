@@ -18,9 +18,9 @@ export const Route = createFileRoute("/benefits")({
         content:
           "Tax-advantaged employee benefits and Section 125 cafeteria plans for companies with 50+ full-time employees.",
       },
-      { property: "og:url", content: "https://build-a-buddy-16.lovable.app/benefits" },
+      { property: "og:url", content: "https://legendsinsuranceservices.lovable.app/benefits" },
     ],
-    links: [{ rel: "canonical", href: "https://build-a-buddy-16.lovable.app/benefits" }],
+    links: [{ rel: "canonical", href: "https://legendsinsuranceservices.lovable.app/benefits" }],
   }),
   component: BenefitsPage,
 });
