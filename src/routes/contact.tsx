@@ -15,7 +15,7 @@ declare global {
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Legends Insurance Services" },
+      { title: "Contact Us | Legends Insurance Services — Sarasota, FL" },
       {
         name: "description",
         content:

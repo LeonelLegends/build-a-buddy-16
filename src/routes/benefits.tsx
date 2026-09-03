@@ -6,7 +6,7 @@ import teamImg from "@/assets/team.webp";
 export const Route = createFileRoute("/benefits")({
   head: () => ({
     meta: [
-      { title: "Employee Benefits & Section 125 Plans | Legends Insurance" },
+      { title: "Employee Benefits & Section 125 Plans | Sarasota, FL" },
       {
         name: "description",
         content:

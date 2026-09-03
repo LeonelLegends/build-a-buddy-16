@@ -4,7 +4,7 @@ import { PolicySlideshow } from "@/components/PolicySlideshow";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Legends Insurance" },
+      { title: "Our Insurance Services | Legends Insurance Services — Sarasota, FL" },
       {
         name: "description",
         content:
